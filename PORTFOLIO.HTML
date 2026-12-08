@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b16">
+
+    <title>Chintu Sankhla | Data Analyst</title>
+
+    <meta name="description"
+        content="Portfolio of Chintu Sankhla — data analysis with Excel, SQL and PowerPoint, supported by AI tools.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <canvas id="bg"></canvas>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+    <div id="glow"></div>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="nav">
+        <div class="wrap nav-inner">
+
+            <a href="#home" class="logo" aria-label="Chintu Sankhla, back to top"><span class="logo-mark">CS</span><span
+                    class="logo-text"><b>Chintu Sankhla</b><small>Data Analyst</small></span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="mainMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Change theme">🌌</button>
+
+            <nav class="links" id="mainMenu">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#journey">Roadmap</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+        <section class="hero wrap" id="home">
+
+            <div class="hero-content">
+
+                <span class="pill">
+                    <span class="dot"></span>
+                    Open to data analyst internships and entry-level roles
+                </span>
+
+                <p class="hero-greeting">DATA ANALYST</p>
+
+                <h1>
+                    Chintu
+                    <span class="grad">Sankhla</span>
+                    <br>
+                    Turning data into decisions.
+                </h1>
+
+                <div class="type-line">
+                    <span class="type-label">Focused on</span>
+                    <span class="type" id="type"></span>
+                </div>
+
+                <p class="hero-description">
+                    I organize, analyze and present data using Excel, SQL and
+                    PowerPoint, and use AI tools to work faster and explain
+                    findings clearly. Based in Rajasthan, India.
+                </p>
+
+                <div class="cta">
+                    <a href="#projects" class="btn p">View Projects <span>↗</span></a>
+                    <a href="#contact" class="btn">Get in Touch</a>
+                </div>
+
+                <div class="hero-socials">
+                    <span>Core tools:</span>
+                    <span>Excel</span>
+                    <span>•</span>
+                    <span>SQL</span>
+                    <span>•</span>
+                    <span>PowerPoint</span>
+                    <span>•</span>
+                    <span>AI Tools</span>
+                </div>
+
+            </div>
+
+
+            <!-- Hero Visual -->
+            <div class="hero-visual">
+
+                <div class="visual-card">
+
+                    <div class="visual-top">
+                        <div class="window-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <span>analyst.sql</span>
+                    </div>
+
+                    <div class="visual-code">
+                        <p><span class="code-purple">SELECT</span></p>
+                        <p>&nbsp;&nbsp;region,</p>
+                        <p>&nbsp;&nbsp;<span class="code-purple">SUM</span>(sales) <span class="code-purple">AS</span>
+                            total_sales</p>
+                        <p><span class="code-purple">FROM</span> <span class="code-green">orders</span></p>
+                        <p><span class="code-purple">GROUP BY</span> region</p>
+                        <p><span class="code-purple">ORDER BY</span> total_sales <span class="code-purple">DESC</span>;
+                        </p>
+                        <p>&nbsp;</p>
+                        <p><span class="code-green">-- Question first, then the query.</span></p>
+                    </div>
+
+                    <div class="visual-status">
+                        <span class="dot"></span>
+                        Building analysis skills with real datasets
+                    </div>
+
+                </div>
+
+                <div class="floating-badge badge-one">▥ Excel &amp; Pivot Tables</div>
+                <div class="floating-badge badge-two">✦ AI-Assisted Analysis</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= STATS ================= -->
+        <section class="stats wrap">
+
+            <div class="stat">
+                <b data-n="1">0</b>
+                <span>Featured Project</span>
+            </div>
+
+            <div class="stat">
+                <b data-n="5">0</b>
+                <span>Tools &amp; Technologies</span>
+            </div>
+
+            <div class="stat">
+                <b data-n="3">0</b>
+                <span>Core Focus Areas</span>
+            </div>
+
+        </section>
+
+
+        <!-- ================= MARQUEE ================= -->
+        <div class="marq">
+            <div class="track">
+
+                <span>Excel</span><span>✦</span>
+                <span>SQL</span><span>✦</span>
+                <span>PowerPoint</span><span>✦</span>
+                <span>Pivot Tables</span><span>✦</span>
+                <span>Data Cleaning</span><span>✦</span>
+                <span>Dashboards</span><span>✦</span>
+                <span>AI Tools</span><span>✦</span>
+
+                <span>Excel</span><span>✦</span>
+                <span>SQL</span><span>✦</span>
+                <span>PowerPoint</span><span>✦</span>
+                <span>Pivot Tables</span><span>✦</span>
+                <span>Data Cleaning</span><span>✦</span>
+                <span>Dashboards</span><span>✦</span>
+                <span>AI Tools</span><span>✦</span>
+
+            </div>
+        </div>
+
+
+        <!-- ================= ABOUT ================= -->
+        <section id="about" class="wrap rv">
+
+            <div class="eyebrow">ABOUT</div>
+
+            <h2>
+                Data that people
+                <span class="grad">can actually use.</span>
+            </h2>
+
+            <div class="about">
+
+                <div class="glass about-content">
+
+                    <h3>Profile</h3>
+
+                    <p>
+                        I work with data end to end: collecting it, cleaning it,
+                        analyzing it and presenting the results in a way that
+                        non-technical people can understand and act on.
+                    </p>
+
+                    <p>
+                        I am comfortable with the Microsoft Office tools,
+                        especially Excel and PowerPoint, and I am building strong
+                        SQL skills. I use AI tools to speed up research, check
+                        my logic and explain results clearly.
+                    </p>
+
+                    <div class="chips">
+                        <span>Data Cleaning</span>
+                        <span>Reporting</span>
+                        <span>Presentations</span>
+                        <span>Clear Communication</span>
+                    </div>
+
+                </div>
+
+
+                <div class="glass about-highlight">
+
+                    <div class="highlight-icon">✦</div>
+
+                    <h3>How I Work</h3>
+
+                    <p>Ask the right question. Find the answer in the data. Present it clearly.</p>
+
+                    <span class="highlight-caption">Insight over decoration.</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SKILLS ================= -->
+        <section id="skills" class="wrap rv">
+
+            <div class="eyebrow">SKILLS</div>
+
+            <h2>
+                Tools I use for
+                <span class="grad">analysis.</span>
+            </h2>
+
+            <p class="section-description">
+                The tools I use to prepare, analyze and present data.
+            </p>
+
+            <div class="skills-grid">
+
+                <div class="glass skill-card">
+                    <div class="skill-icon">▥</div>
+                    <h3>Microsoft Excel</h3>
+                    <p>Data cleaning, formulas, Pivot Tables, charts and summary dashboards.</p>
+                    <div class="chips">
+                        <span>Formulas</span>
+                        <span>Pivot Tables</span>
+                        <span>Charts</span>
+                    </div>
+                </div>
+
+                <div class="glass skill-card">
+                    <div class="skill-icon">SQL</div>
+                    <h3>SQL</h3>
+                    <p>Querying and summarizing data from tables using filters, grouping and sorting.</p>
+                    <div class="chips">
+                        <span>SELECT</span>
+                        <span>GROUP BY</span>
+                        <span>Filtering</span>
+                    </div>
+                </div>
+
+                <div class="glass skill-card">
+                    <div class="skill-icon">▤</div>
+                    <h3>PowerPoint &amp; Reporting</h3>
+                    <p>Turning analysis into clean slides and short reports that tell a clear story.</p>
+                    <div class="chips">
+                        <span>PowerPoint</span>
+                        <span>Data Storytelling</span>
+                    </div>
+                </div>
+
+                <div class="glass skill-card">
+                    <div class="skill-icon">AI</div>
+                    <h3>AI-Assisted Work</h3>
+                    <p>Using AI tools to research, draft summaries, review logic and learn faster.</p>
+                    <div class="chips">
+                        <span>Research</span>
+                        <span>Summaries</span>
+                        <span>Learning</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROJECTS ================= -->
+        <section id="projects" class="wrap rv">
+
+            <div class="eyebrow">PROJECTS</div>
+
+            <h2>
+                Selected
+                <span class="grad">work.</span>
+            </h2>
+
+            <p class="section-description">
+                A hands-on analysis project showing how I work with data.
+            </p>
+
+            <div class="grid">
+
+                <article class="proj">
+
+                    <div class="project-preview preview-data">
+                        <span class="preview-symbol">▥</span>
+                        <span class="preview-label">EXCEL ANALYSIS</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="n">Data Analysis</div>
+
+                        <h3>Sales Performance Dashboard</h3>
+
+                        <p>
+                            Analyzed sales data in Excel using Pivot Tables and
+                            charts to compare performance across products and
+                            periods, and summarized the findings in a dashboard.
+                        </p>
+
+                        <div class="chips">
+                            <span>Excel</span>
+                            <span>Pivot Tables</span>
+                            <span>Dashboard</span>
+                        </div>
+
+                        <span class="project-status">Excel Dashboard</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ROADMAP ================= -->
+        <section id="journey" class="wrap rv">
+
+            <div class="eyebrow">ROADMAP</div>
+
+            <h2>
+                Where I'm
+                <span class="grad">heading.</span>
+            </h2>
+
+            <div class="timeline">
+
+                <div class="tl">
+                    <small>FOUNDATION</small>
+                    <b>Office Tools and Data Basics</b>
+                    <p>Excel, PowerPoint and structured ways of organizing and presenting information.</p>
+                </div>
+
+                <div class="tl">
+                    <small>CURRENT FOCUS</small>
+                    <b>SQL, Dashboards and AI-Assisted Analysis</b>
+                    <p>Practicing queries, building dashboards and using AI tools to work faster and check results.</p>
+                </div>
+
+                <div class="tl">
+                    <small>NEXT GOAL</small>
+                    <b>Data Analyst Role</b>
+                    <p>Applying these skills on real business data through an internship or entry-level position.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EDUCATION ================= -->
+        <section id="education" class="wrap rv">
+
+            <div class="eyebrow">EDUCATION</div>
+
+            <h2>
+                Academic
+                <span class="grad">background.</span>
+            </h2>
+
+            <div class="education-grid">
+
+                <div class="glass education-card">
+                    <span class="education-number">12</span>
+                    <h3>Senior Secondary (Class 12)</h3>
+                    <p>Board of Secondary Education, Rajasthan</p>
+                    <span class="education-tag">Completed</span>
+                </div>
+
+                <div class="glass education-card">
+                    <span class="education-number">10</span>
+                    <h3>Secondary (Class 10)</h3>
+                    <p>Board of Secondary Education, Rajasthan</p>
+                    <span class="education-tag">Completed</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+        <section id="contact" class="wrap rv">
+
+            <div class="eyebrow">CONTACT</div>
+
+            <h2>
+                Let's work
+                <span class="grad">together.</span>
+            </h2>
+
+            <p class="section-description">
+                Have a data task, an internship opportunity or a question?
+                Send a message and I will reply as soon as I can.
+            </p>
+
+            <!-- Quick contact -->
+            <div class="contact-links">
+
+                <a class="glass contact-link" href="mailto:sankhlachintu00@gmail.com">
+                    <span class="contact-icon">✉</span>
+                    <span>
+                        <small>Email</small>
+                        <b>sankhlachintu00@gmail.com</b>
+                    </span>
+                </a>
+
+                <a class="glass contact-link" href="https://www.linkedin.com/in/chintu-sankhla-a5430a399/"
+                    target="_blank" rel="noopener noreferrer">
+                    <span class="contact-icon">in</span>
+                    <span>
+                        <small>LinkedIn</small>
+                        <b>Chintu Sankhla</b>
+                    </span>
+                </a>
+
+                <a class="glass contact-link" href="https://github.com/sankhlachintu00-collab" target="_blank"
+                    rel="noopener noreferrer">
+                    <span class="contact-icon">GH</span>
+                    <span>
+                        <small>GitHub</small>
+                        <b>sankhlachintu00-collab</b>
+                    </span>
+                </a>
+
+                <a class="glass contact-link" href="https://wa.me/918619337907" target="_blank"
+                    rel="noopener noreferrer">
+                    <span class="contact-icon">💬</span>
+                    <span>
+                        <small>WhatsApp</small>
+                        <b>+91 86193 37907</b>
+                    </span>
+                </a>
+
+
+            </div>
+
+            <div class="glass contact-card">
+
+                <form id="contactForm">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5"
+                            placeholder="Tell me about your data task or opportunity" required></textarea>
+                    </div>
+
+
+                    <div class="hp" aria-hidden="true">
+                        <label for="website">Leave this field empty</label>
+                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <button class="btn p" type="submit">Send Message <span>↗</span></button>
+
+                    <p id="msg" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="wrap footer-inner">
+
+            <a href="#home" class="logo" aria-label="Chintu Sankhla, back to top"><span class="logo-mark">CS</span><span
+                    class="logo-text"><b>Chintu Sankhla</b><small>Data Analyst</small></span></a>
+
+            <p>Data Analysis · Excel · SQL · PowerPoint</p>
+
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/chintu-sankhla-a5430a399/" target="_blank"
+                    rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn</a>
+                <a href="https://github.com/sankhlachintu00-collab" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub profile">GitHub</a>
+                <a href="https://wa.me/918619337907" target="_blank" rel="noopener noreferrer"
+                    aria-label="Chat on WhatsApp">WhatsApp</a>
+                <a href="mailto:sankhlachintu00@gmail.com" aria-label="Send an email">Email</a>
+            </div>
+
+            <span>© <span id="year">2026</span> Chintu Sankhla · Rajasthan, India</span>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
